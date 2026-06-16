@@ -1,0 +1,21 @@
+{
+  "name": "sanctions-sentinel",
+  "version": "1.0.0",
+  "description": "GenLayer Intelligent Contract implementing an AI-Native Compliance Interceptor that protects protocols from sanctioned/restricted activity using decentralized AI consensus.",
+  "keywords": [
+    "genlayer", "compliance", "sanctions", "blockchain",
+    "ai", "consensus", "web3", "defi", "interceptor", "regtech"
+  ],
+  "homepage": "https://studio.genlayer.com/?import-contract=0x4BDc3aDD7049046E873D4C0ebCA1fA7B61Ef8f49",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JimmyOgb/sanctions-sentinel"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx serve frontend/",
+    "start": "npx serve frontend/",
+    "deploy:netlify": "netlify deploy --prod --dir frontend/",
+    "deploy:vercel": "vercel --prod"
+  }
+}
