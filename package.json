@@ -3,8 +3,16 @@
   "version": "1.0.0",
   "description": "GenLayer Intelligent Contract implementing an AI-Native Compliance Interceptor that protects protocols from sanctioned/restricted activity using decentralized AI consensus.",
   "keywords": [
-    "genlayer", "compliance", "sanctions", "blockchain",
-    "ai", "consensus", "web3", "defi", "interceptor", "regtech"
+    "genlayer",
+    "compliance",
+    "sanctions",
+    "blockchain",
+    "ai",
+    "consensus",
+    "web3",
+    "defi",
+    "interceptor",
+    "regtech"
   ],
   "homepage": "https://studio.genlayer.com/?import-contract=0x4BDc3aDD7049046E873D4C0ebCA1fA7B61Ef8f49",
   "repository": {
@@ -16,6 +24,11 @@
     "dev": "npx serve frontend/",
     "start": "npx serve frontend/",
     "deploy:netlify": "netlify deploy --prod --dir frontend/",
-    "deploy:vercel": "vercel --prod"
+    "deploy:vercel": "vercel --prod",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.105.0"
   }
 }
